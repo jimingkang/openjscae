@@ -1,0 +1,11 @@
+const makeOutput = ({ sources, extras }) => sources.state
+  .filter((state) => state.design && state.languages && state.viewer)
+  // TODO: add omiting of a few complex fields like the cache , the filetree, the solids
+  .skipRepeatsWith((state, previousState) => JSON.stringify(state) === JSON.stringify(previousState))
+  .combine((state, i18n) => {
+    const geometry = state.design && state.design.solids ? state.design.solids : []
+    return require('../views/main')(state, i18n, extras.paramsCallbacktoStream, extras.editorCallbackToStream, geometry)
+  },
+    sources.i18n.filter((x) => x.type === 'changeSettings').map((x) => x.data))
+
+module.exports = makeOutput
