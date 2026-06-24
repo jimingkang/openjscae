@@ -7,6 +7,7 @@ const { promisify } = require('util')
 const { compileSourceToFreeCad } = require('../freecadCompiler')
 const { compileFemAnnotatedSourceToScad, compileFemAnnotatedSourceToViewerSource } = require('../femAnnotationParser')
 const { solveBeamAnnotatedSource } = require('../beamSolver')
+const { solveBeamSimoAnnotatedSource } = require('../beamSimoSolver')
 const { methodNotAllowed, readJsonBody, sendJson } = require('../lib/httpUtils')
 
 const execFile = promisify(childProcess.execFile)
@@ -83,6 +84,15 @@ const createVtkPreview = async (command, resultsPath) => {
 }
 
 const runOscad2Fem = async (payload) => {
+  if (payload.source && payload.source.includes('@fem: element beam-simo')) {
+    const beamResult = await solveBeamSimoAnnotatedSource(payload.source, {
+      filename: payload.filename || 'browser-project.js',
+      pythonCommand: resolvePythonCommand(payload),
+      timeoutMs: payload.timeoutMs
+    })
+    if (beamResult) return beamResult
+  }
+
   if (payload.source && payload.source.includes('@fem: element beam')) {
     const beamResult = solveBeamAnnotatedSource(payload.source, {
       filename: payload.filename || 'browser-project.js'

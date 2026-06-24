@@ -21,15 +21,15 @@ const selectFixedEnd = (beam, fixedSpecs, axisIndex) => {
   return { fixed: beam.start, free: beam.end }
 }
 
-const selectLoad = (forces, beamAxisIndex) => {
+const sumLoads = (forces) => {
+  const loadVector = [0, 0, 0]
   for (const force of forces) {
     const vector = force.vector || [0, 0, 0]
     for (let index = 0; index < 3; index++) {
-      if (Math.abs(number(vector[index], 0)) > 0) return { direction: index, value: number(vector[index], 0) }
+      loadVector[index] += number(vector[index], 0)
     }
   }
-  const direction = beamAxisIndex === 2 ? 1 : 2
-  return { direction, value: 0 }
+  return loadVector
 }
 
 const inertiaForDirection = (section, direction, beamAxisIndex) => {
@@ -77,16 +77,20 @@ const solveBeamModel = (model) => {
   if (offAxis) throw new Error('Beam solver currently supports axis-aligned beams only')
 
   const fixedEnd = selectFixedEnd(beam, (model.fem && model.fem.fixed) || [], axisIndex)
-  const load = selectLoad((model.fem && model.fem.forces) || [], axisIndex)
+  const loadVector = sumLoads((model.fem && model.fem.forces) || [])
   const section = beam.section || { width: 1, height: 1 }
   const material = model.material || {}
   const youngsModulus = number(material.E || material.youngsModulus, 210e9)
-  const { area, inertia } = inertiaForDirection(section, load.direction, axisIndex)
-  const isAxial = load.direction === axisIndex
-  if (!isAxial && inertia <= 0) throw new Error('Beam bending inertia must be greater than zero')
-
-  const maxDisplacement = beamDisplacementAt(length, length, load.value, youngsModulus, area, inertia, isAxial)
-  const targetScale = maxDisplacement === 0 ? 1 : length * 0.25 / Math.abs(maxDisplacement)
+  const loadCases = loadVector.map((value, direction) => {
+    const { area, inertia } = inertiaForDirection(section, direction, axisIndex)
+    const isAxial = direction === axisIndex
+    if (Math.abs(value) > 0 && !isAxial && inertia <= 0) throw new Error('Beam bending inertia must be greater than zero')
+    return { direction, value, area, inertia, isAxial }
+  })
+  const activeLoadCases = loadCases.filter((item) => Math.abs(item.value) > 0)
+  const endDisplacement = loadCases.map((item) => beamDisplacementAt(length, length, item.value, youngsModulus, item.area, item.inertia, item.isAxial))
+  const maxDisplacement = Math.sqrt(endDisplacement.reduce((sum, value) => sum + value * value, 0))
+  const targetScale = maxDisplacement === 0 ? 1 : length * 0.25 / maxDisplacement
   const visualScale = Math.max(1, Math.min(targetScale, number(process.env.BEAM_VISUAL_SCALE_MAX, 250000)))
   const segmentCount = number(model.mesh && model.mesh.beamSegments, 24)
   const segments = []
@@ -100,7 +104,9 @@ const solveBeamModel = (model) => {
     const sm = (s0 + s1) / 2
     const center = fixedEnd.fixed.slice()
     center[axisIndex] += axisDirection * sm
-    center[load.direction] += beamDisplacementAt(sm, length, load.value, youngsModulus, area, inertia, isAxial) * visualScale
+    loadCases.forEach((item) => {
+      center[item.direction] += beamDisplacementAt(sm, length, item.value, youngsModulus, item.area, item.inertia, item.isAxial) * visualScale
+    })
     const ratio = segmentCount <= 1 ? 1 : index / (segmentCount - 1)
     segments.push({
       center,
@@ -115,16 +121,21 @@ const solveBeamModel = (model) => {
     viewerSource: makeSegmentSource(segments),
     stats: {
       length,
-      area,
-      inertia,
       youngsModulus,
-      load: load.value,
-      loadDirection: AXIS_NAMES[load.direction],
+      loadVector,
+      loads: activeLoadCases.map((item) => ({
+        direction: AXIS_NAMES[item.direction],
+        value: item.value,
+        area: item.area,
+        inertia: item.inertia,
+        axial: item.isAxial
+      })),
+      endDisplacement,
       maxDisplacement,
       visualScale,
       segments: segmentCount
     },
-    message: `Beam solved. Max displacement ${maxDisplacement.toExponential(6)} m. Display scale ${visualScale.toExponential(3)}x.`
+    message: `Beam solved with ${activeLoadCases.length} load(s). Max displacement ${maxDisplacement.toExponential(6)} m. Display scale ${visualScale.toExponential(3)}x.`
   }
 }
 

@@ -238,7 +238,7 @@ const parseFemDirective = (directive, geometry, index) => {
     }
   }
 
-  const elementMatch = normalized.match(/^element\s+(solid|beam|shell|plate)\b/i)
+  const elementMatch = normalized.match(/^element\s+(solid|beam-simo|beam|shell|plate)\b/i)
   if (elementMatch) {
     return {
       kind: 'element',
@@ -351,7 +351,7 @@ const formatNumber = (value) => {
 const scadVector = (value) => `[${value.map(formatNumber).join(', ')}]`
 
 const compileGeometryToScad = (geometry) => {
-  if (geometry.element && geometry.element.type === 'beam') {
+  if (geometry.element && (geometry.element.type === 'beam' || geometry.element.type === 'beam-simo')) {
     throw new Error('Beam elements are recognized, but the OpenSCAD/Gmsh solve route only supports solid tetra elements. Use a solid cube/cylinder for Solve FEM, or use the FreeCAD beam compiler path.')
   }
   if (geometry.element && geometry.element.type === 'shell') {
@@ -435,7 +435,7 @@ const compileBeamGeometryToViewerLine = (geometry) => {
 }
 
 const compileFemModelToViewerSource = (model) => {
-  const beamGeometry = model.geometry.filter((item) => item.element && item.element.type === 'beam')
+  const beamGeometry = model.geometry.filter((item) => item.element && (item.element.type === 'beam' || item.element.type === 'beam-simo'))
   if (beamGeometry.length === 0) return undefined
   const lines = beamGeometry.map(compileBeamGeometryToViewerLine)
   return `// Beam preview generated for the OpenJSCAD viewer.

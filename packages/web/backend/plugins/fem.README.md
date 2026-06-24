@@ -53,6 +53,7 @@ Supported annotation directives:
 // @fem: load 1000 z=max
 // @fem: mesh 2
 // @fem: element beam
+// @fem: element beam-simo
 // @fem: section rectangular 1 1
 // @fem: element shell
 // @fem: shell thickness=1
@@ -77,6 +78,14 @@ beam([0, 0, 0], [10, 0, 0]) // @fem: element beam // @fem: section rectangular 1
 ```
 
 The current beam solver is a first-pass Euler-Bernoulli cantilever solver. It supports one axis-aligned two-node beam, rectangular section, one fixed end, and one point load. The result is mapped back into the OpenJSCAD viewer as a visually deformed segmented beam.
+
+The Python Simo beam path can be selected with:
+
+```js
+beam([0, 0, 0], [10, 0, 0], [1, 1]) // @fem: element beam-simo // @fem: section rectangular 1 1 // @fem: fix x=0 // @fem: load -1000 z=max
+```
+
+`beam-simo` uses `backend/newqwen_simo.py` through the same `POST /plugins/fem/solve/openscad` route. It currently supports one axis-aligned cantilever beam with rectangular section and a transverse end load, returning `viewerSource`, displacement `stats`, and a status `message` for the browser viewer.
 
 Plate/shell intent can be expressed with:
 
