@@ -262,16 +262,40 @@ def solve_cantilever_end_force_exact(
         return m_end
 
     lo = 0.0
-    hi = max(q_abs * L, 1.0e-9)
     r_lo = residual(lo)
+    hi = max(q_abs * L * 2.0 + np.pi, 1.0e-9)
     r_hi = residual(hi)
+
+    # Use the first positive root to stay on the fundamental fish-pole branch.
+    previous_m = lo
+    previous_r = r_lo
+    bracket = None
+    for m in np.linspace(hi / 400.0, hi, 400):
+        r = residual(m)
+        if previous_r * r <= 0:
+            bracket = (previous_m, m, previous_r, r)
+            break
+        previous_m = m
+        previous_r = r
+
     expand = 0
-    while r_lo * r_hi > 0 and expand < 40:
+    while bracket is None and expand < 20:
+        start = hi
         hi *= 2.0
+        previous_m = start
+        previous_r = r_hi
         r_hi = residual(hi)
+        for m in np.linspace(start + (hi - start) / 400.0, hi, 400):
+            r = residual(m)
+            if previous_r * r <= 0:
+                bracket = (previous_m, m, previous_r, r)
+                break
+            previous_m = m
+            previous_r = r
         expand += 1
 
-    if r_lo * r_hi <= 0:
+    if bracket is not None:
+        lo, hi, r_lo, r_hi = bracket
         for _ in range(80):
             mid = 0.5 * (lo + hi)
             r_mid = residual(mid)

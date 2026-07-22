@@ -130,21 +130,22 @@ const solveBeamSimoModel = async (model, options) => {
   })
 
   const command = resolvePythonCommand(options)
-  const curvatureVector = [0, 0, 0]
+  const forceBendingVector = [0, 0, 0]
   activeLoadCases.forEach((item) => {
-    curvatureVector[item.direction] = item.moment / (youngsModulus * item.inertia)
+    forceBendingVector[item.direction] = item.value / (youngsModulus * item.inertia)
   })
-  const curvatureMagnitude = vectorLength(curvatureVector)
-  const transverseDirection = curvatureMagnitude > 0
-    ? vectorScale(curvatureVector, 1 / curvatureMagnitude)
+  const forceBendingMagnitude = vectorLength(forceBendingVector)
+  const transverseDirection = forceBendingMagnitude > 0
+    ? vectorScale(forceBendingVector, 1 / forceBendingMagnitude)
     : [0, 0, 0]
-  const solved = curvatureMagnitude > 0
+  const solved = forceBendingMagnitude > 0
     ? await runSimoCase(command, {
       length,
       nodes: nodeCount,
       E: 1,
       I: 1,
-      M: curvatureMagnitude,
+      P: forceBendingMagnitude,
+      loadType: 'end-force',
       loadAxis: 1
     }, options)
     : undefined
@@ -169,7 +170,7 @@ const solveBeamSimoModel = async (model, options) => {
   }, 0)
   const preserveArcThreshold = number(process.env.SIMO_BEAM_PRESERVE_ARC_THRESHOLD, 0.05)
   const preserveArc = maxDisplacement >= length * preserveArcThreshold
-  const totalRotation = curvatureMagnitude * length
+  const maxRotation = number(solved && solved.stats && solved.stats.maxRotation, 0)
   const targetScale = maxDisplacement === 0 ? 1 : length * 0.25 / Math.abs(maxDisplacement)
   const visualScale = preserveArc ? 1 : Math.max(1, Math.min(targetScale, number(process.env.SIMO_BEAM_VISUAL_SCALE_MAX, process.env.BEAM_VISUAL_SCALE_MAX || 250000)))
   const baseSize = [number(section.width, 1), number(section.width, 1), number(section.height, 1)]
@@ -200,15 +201,15 @@ const solveBeamSimoModel = async (model, options) => {
         inertia: item.inertia,
         equivalentEndMoment: item.moment
       })),
-      curvatureVector,
-      curvatureMagnitude,
-      totalRotation,
+      forceBendingVector,
+      forceBendingMagnitude,
+      maxRotation,
       visualScale,
       preserveArc,
       maxDisplacement,
       segments: segments.length
     },
-    message: `Simo beam solved with ${activeLoadCases.length} load(s). Max displacement ${maxDisplacement.toExponential(6)} m. Total rotation ${totalRotation.toExponential(3)} rad. Display scale ${visualScale.toExponential(3)}x.`
+    message: `Simo fish-pole beam solved with ${activeLoadCases.length} tip force(s). Max displacement ${maxDisplacement.toExponential(6)} m. Tip rotation ${maxRotation.toExponential(3)} rad. Display scale ${visualScale.toExponential(3)}x.`
   }
 }
 

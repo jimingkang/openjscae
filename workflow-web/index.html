@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Cache-Control" content="no-store">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>WI-ME-36 Workflow Viewer</title>
+    <link rel="stylesheet" href="styles.css?v=20260721-8">
+  </head>
+  <body class="sidebar-collapsed">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">WI</span>
+        <div>
+          <h1>WI-ME-36</h1>
+          <p>NeoVolta 60kW Horizontal Chiller</p>
+        </div>
+      </div>
+      <label class="search">
+        <span>Search</span>
+        <input id="searchInput" type="search" placeholder="Process, tool, part, key point">
+      </label>
+      <nav id="familyTabs" class="family-tabs" aria-label="Process groups"></nav>
+      <div class="summary">
+        <div><strong id="tabCount">0</strong><span>tabs</span></div>
+        <div><strong id="stepCount">0</strong><span>steps</span></div>
+        <div><strong id="toolCount">0</strong><span>tools</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="toolbar">
+        <div>
+          <h2>Assembly Workflow Management</h2>
+        </div>
+        <div class="meta">
+          <button id="sidebarToggle" class="sidebar-toggle" type="button" aria-expanded="false">Filters</button>
+          <span id="versionMeta">A/0</span>
+          <span id="dateMeta">-</span>
+        </div>
+      </section>
+
+      <section class="view-shell">
+        <nav class="view-tabs" aria-label="Workflow views">
+          <button class="view-tab active" data-view-tab="instructions">Work Instructions</button>
+          <button class="view-tab" data-view-tab="monitor">Streamline Monitor</button>
+        </nav>
+
+        <div class="view-content">
+          <section id="monitorView" class="management view-panel" hidden>
+            <div class="panel-head">
+              <div>
+                <h3>Streamline Monitor</h3>
+                <p class="muted">Swimlanes are grouped by operation operator.</p>
+              </div>
+              <div id="statusSummary" class="status-summary"></div>
+            </div>
+            <div id="swimlanes" class="swimlanes"></div>
+          </section>
+
+          <section id="instructionsView" class="content-grid view-panel">
+            <section class="flow-band">
+              <div id="flowRail" class="flow-rail"></div>
+            </section>
+            <article id="detail" class="detail"></article>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="workflow-data.js?v=20260721-9"></script>
+    <script src="bom-data.js?v=20260721-9"></script>
+    <script src="app.js?v=20260721-9"></script>
+  </body>
+</html>
