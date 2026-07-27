@@ -170,6 +170,7 @@ h2 {
 }
 
 .sidebar-toggle,
+.toolbar-button,
 .meta span, .badge, .chip {
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -179,13 +180,20 @@ h2 {
   white-space: nowrap;
 }
 
-.sidebar-toggle {
+.sidebar-toggle,
+.toolbar-button {
   min-height: 34px;
   color: var(--ink);
   font: inherit;
   font-size: 12px;
   font-weight: 800;
   cursor: pointer;
+}
+
+.toolbar-button {
+  border-color: #b7cfe4;
+  background: #e8f1fb;
+  color: var(--blue);
 }
 
 body:not(.sidebar-collapsed) .sidebar-toggle {
@@ -732,5 +740,112 @@ meter {
   .detail-body {
     gap: 18px;
     padding: 20px;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  :root {
+    --ink: #111;
+    --muted: #444;
+    --line: #c8c8c8;
+    --bg: #fff;
+    --shadow: none;
+  }
+
+  body {
+    display: block;
+    min-height: 0;
+    background: #fff;
+    color: #111;
+    font-size: 11pt;
+  }
+
+  .sidebar,
+  .toolbar,
+  .view-tabs,
+  .flow-band,
+  #monitorView,
+  .status-button,
+  .step-images a::after {
+    display: none !important;
+  }
+
+  .main,
+  .view-content,
+  .detail,
+  .detail-head,
+  .detail-body {
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+    background: #fff;
+  }
+
+  #instructionsView,
+  .content-grid,
+  .detail-body,
+  .steps,
+  .controls {
+    display: block;
+  }
+
+  .detail-head {
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+  }
+
+  .detail-title {
+    display: block;
+  }
+
+  .detail-title h3 {
+    font-size: 18pt;
+    line-height: 1.2;
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .info-box,
+  .step,
+  .control-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-color: var(--line);
+  }
+
+  .step,
+  .control-card {
+    margin-bottom: 8px;
+  }
+
+  .chip {
+    border-color: var(--line);
+    padding: 3px 7px;
+  }
+
+  .step-images {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .step-images img {
+    max-height: 180px;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
   }
 }

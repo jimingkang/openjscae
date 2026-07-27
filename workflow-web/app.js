@@ -33,6 +33,7 @@ const viewTabs = document.querySelectorAll('[data-view-tab]')
 const instructionsView = document.querySelector('#instructionsView')
 const monitorView = document.querySelector('#monitorView')
 const sidebarToggle = document.querySelector('#sidebarToggle')
+const exportPdfButton = document.querySelector('#exportPdfButton')
 
 const escapeHtml = value => String(value || '').replace(/[&<>"']/g, char => ({
   '&': '&amp;',
@@ -211,6 +212,35 @@ function stepImages (images) {
   </div>`
 }
 
+function selectedItem () {
+  return workflow.find(item => item.code === state.selected)
+}
+
+function exportCurrentPdf () {
+  const item = selectedItem()
+  const originalTitle = document.title
+  const originalView = state.view
+  const fileTitle = item ? `${item.code} ${item.wi}` : 'Workflow'
+
+  const cleanup = () => {
+    document.title = originalTitle
+    document.body.classList.remove('printing')
+    state.view = originalView
+    render()
+    window.removeEventListener('afterprint', cleanup)
+  }
+
+  state.view = 'instructions'
+  document.body.classList.add('printing')
+  document.title = fileTitle.replace(/[\\/:*?"<>|]/g, '-')
+  render()
+
+  window.addEventListener('afterprint', cleanup)
+  window.setTimeout(() => {
+    window.print()
+  }, 100)
+}
+
 function renderDetail (item) {
   if (!item) {
     detail.innerHTML = '<div class="detail-body"><p class="muted">No matching process.</p></div>'
@@ -325,6 +355,8 @@ searchInput.addEventListener('input', event => {
   state.query = event.target.value
   render()
 })
+
+exportPdfButton.addEventListener('click', exportCurrentPdf)
 
 if (localStorage.getItem('sidebarCollapsed') === 'false') {
   document.body.classList.remove('sidebar-collapsed')
