@@ -34,6 +34,8 @@ const instructionsView = document.querySelector('#instructionsView')
 const monitorView = document.querySelector('#monitorView')
 const sidebarToggle = document.querySelector('#sidebarToggle')
 const exportPdfButton = document.querySelector('#exportPdfButton')
+const exportAllPdfButton = document.querySelector('#exportAllPdfButton')
+const printAll = document.querySelector('#printAll')
 
 const escapeHtml = value => String(value || '').replace(/[&<>"']/g, char => ({
   '&': '&amp;',
@@ -201,12 +203,12 @@ function chips (items) {
   return `<div class="chips">${items.map(item => `<span class="chip">${escapeHtml(item)}</span>`).join('')}</div>`
 }
 
-function stepImages (images) {
+function stepImages (images, loading = 'lazy') {
   if (!images || !images.length) return ''
   return `<div class="step-images">
     ${images.map((image, index) => `
       <a href="${escapeHtml(image.src)}" target="_blank" rel="noopener">
-        <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt || `Step image ${index + 1}`)}" loading="lazy">
+        <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt || `Step image ${index + 1}`)}" loading="${escapeHtml(loading)}">
       </a>
     `).join('')}
   </div>`
@@ -214,6 +216,29 @@ function stepImages (images) {
 
 function selectedItem () {
   return workflow.find(item => item.code === state.selected)
+}
+
+function printableTitle (value) {
+  return String(value || 'Workflow').replace(/[\\/:*?"<>|]/g, '-')
+}
+
+function waitForImages (container) {
+  const images = [...container.querySelectorAll('img')]
+  if (!images.length) return Promise.resolve()
+
+  const loaded = Promise.all(images.map(image => {
+    if (image.complete) return Promise.resolve()
+    return new Promise(resolve => {
+      image.addEventListener('load', resolve, { once: true })
+      image.addEventListener('error', resolve, { once: true })
+    })
+  }))
+
+  const timeout = new Promise(resolve => {
+    window.setTimeout(resolve, 10000)
+  })
+
+  return Promise.race([loaded, timeout])
 }
 
 function exportCurrentPdf () {
@@ -225,14 +250,16 @@ function exportCurrentPdf () {
   const cleanup = () => {
     document.title = originalTitle
     document.body.classList.remove('printing')
+    document.body.classList.remove('printing-all')
     state.view = originalView
+    printAll.innerHTML = ''
     render()
     window.removeEventListener('afterprint', cleanup)
   }
 
   state.view = 'instructions'
   document.body.classList.add('printing')
-  document.title = fileTitle.replace(/[\\/:*?"<>|]/g, '-')
+  document.title = printableTitle(fileTitle)
   render()
 
   window.addEventListener('afterprint', cleanup)
@@ -241,20 +268,16 @@ function exportCurrentPdf () {
   }, 100)
 }
 
-function renderDetail (item) {
-  if (!item) {
-    detail.innerHTML = '<div class="detail-body"><p class="muted">No matching process.</p></div>'
-    return
-  }
-
-  detail.innerHTML = `
+function detailHtml (item, options = {}) {
+  const { includeStatus = true, imageLoading = 'lazy' } = options
+  return `
     <div class="detail-head">
       <div class="detail-title">
         <div>
           <span class="code">${escapeHtml(item.code)}</span>
           <h3>${escapeHtml(item.name)}</h3>
         </div>
-        <button class="status-button detail-status" data-status-code="${item.code}">${escapeHtml(itemStatus(item))}</button>
+        ${includeStatus ? `<button class="status-button detail-status" data-status-code="${item.code}">${escapeHtml(itemStatus(item))}</button>` : ''}
       </div>
       <p class="muted">${escapeHtml(item.familyLabel)} &middot; Station ${escapeHtml(item.station)} &middot; ${escapeHtml(operatorName(item))} &middot; ${escapeHtml(item.date)} &middot; ${escapeHtml(item.version)} &middot; ${escapeHtml(item.wi)}</p>
     </div>
@@ -275,7 +298,7 @@ function renderDetail (item) {
                 <p>${textBlock(step.action)}</p>
                 ${step.keyPoint ? `<p class="note"><strong>Key point:</strong> ${textBlock(step.keyPoint)}</p>` : ''}
                 ${step.consequence ? `<p class="note"><strong>Consequence:</strong> ${textBlock(step.consequence)}</p>` : ''}
-                ${stepImages(step.images)}
+                ${stepImages(step.images, imageLoading)}
               </div>
             </div>
           `).join('')}
@@ -296,6 +319,58 @@ function renderDetail (item) {
       </section>
     </div>
   `
+}
+
+function renderDetail (item) {
+  if (!item) {
+    detail.innerHTML = '<div class="detail-body"><p class="muted">No matching process.</p></div>'
+    return
+  }
+
+  detail.innerHTML = detailHtml(item, { includeStatus: true })
+}
+
+function allOperationsHtml () {
+  const first = workflow[0]
+  const date = first ? first.date : '-'
+  const version = first ? first.version : '-'
+
+  return `
+    <header class="print-cover">
+      <span class="code">WI-ME-36</span>
+      <h1>All Operation Work Instructions</h1>
+      <p class="muted">NeoVolta 60kW Horizontal Chiller &middot; ${workflow.length} operations &middot; ${escapeHtml(date)} &middot; ${escapeHtml(version)}</p>
+    </header>
+    ${workflow.map(item => `
+      <article class="detail print-operation">
+        ${detailHtml(item, { includeStatus: false, imageLoading: 'eager' })}
+      </article>
+    `).join('')}
+  `
+}
+
+function exportAllPdf () {
+  const originalTitle = document.title
+
+  const cleanup = () => {
+    document.title = originalTitle
+    document.body.classList.remove('printing')
+    document.body.classList.remove('printing-all')
+    printAll.innerHTML = ''
+    window.removeEventListener('afterprint', cleanup)
+  }
+
+  printAll.innerHTML = allOperationsHtml()
+  document.body.classList.add('printing')
+  document.body.classList.add('printing-all')
+  document.title = printableTitle('WI-ME-36 All Operation Work Instructions')
+
+  window.addEventListener('afterprint', cleanup)
+  waitForImages(printAll).then(() => {
+    window.setTimeout(() => {
+      window.print()
+    }, 100)
+  })
 }
 
 function render () {
@@ -357,6 +432,7 @@ searchInput.addEventListener('input', event => {
 })
 
 exportPdfButton.addEventListener('click', exportCurrentPdf)
+exportAllPdfButton.addEventListener('click', exportAllPdf)
 
 if (localStorage.getItem('sidebarCollapsed') === 'false') {
   document.body.classList.remove('sidebar-collapsed')

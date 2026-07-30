@@ -661,6 +661,16 @@ meter {
   border-color: #e1c0bc;
 }
 
+.print-all {
+  position: absolute;
+  top: 0;
+  left: -100000px;
+  width: 210mm;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
 @media (min-width: 700px) {
   .toolbar {
     flex-direction: row;
@@ -775,6 +785,23 @@ meter {
     display: none !important;
   }
 
+  .print-all {
+    display: none;
+  }
+
+  body.printing-all .main {
+    display: none !important;
+  }
+
+  body.printing-all .print-all {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    visibility: visible;
+  }
+
   .main,
   .view-content,
   .detail,
@@ -809,6 +836,28 @@ meter {
   .detail-title h3 {
     font-size: 18pt;
     line-height: 1.2;
+  }
+
+  .print-cover {
+    break-after: page;
+    page-break-after: always;
+    padding-top: 35mm;
+  }
+
+  .print-cover h1 {
+    margin: 8px 0;
+    font-size: 24pt;
+  }
+
+  .print-operation {
+    break-before: page;
+    page-break-before: always;
+    overflow: visible;
+  }
+
+  .print-cover + .print-operation {
+    break-before: auto;
+    page-break-before: auto;
   }
 
   .info-grid {
