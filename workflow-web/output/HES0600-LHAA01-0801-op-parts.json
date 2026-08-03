@@ -1,0 +1,1938 @@
+{
+  "sourceStep": "HES0600-LHAA01-0801.stp",
+  "parsedAt": "2026-08-03T15:06:44.638Z",
+  "summary": {
+    "stpDistinctOccurrenceCodes": 262,
+    "stpDistinctProductCodes": 263,
+    "workflowOperationCount": 60,
+    "matchedOperationCount": 38,
+    "matchedMaterialRows": 135,
+    "unmatchedMaterialRows": 18
+  },
+  "operations": [
+    {
+      "op": "PA10-1",
+      "opName": "Pre-installed water pump assembly",
+      "wi": "WI-ME-36-PA10-1",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA10-1",
+          "opName": "Pre-installed water pump assembly",
+          "wi": "WI-ME-36-PA10-1",
+          "family": "PA",
+          "materialCode": "E0-30002-30",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "E0-30002-30",
+          "material": "E0-30002-30 AC Variable Frequency Pump EPH4500H-55 4.5kW Inlet and Outlet Chuck Type"
+        },
+        {
+          "op": "PA10-1",
+          "opName": "Pre-installed water pump assembly",
+          "wi": "WI-ME-36-PA10-1",
+          "family": "PA",
+          "materialCode": "M0-01638-16",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-16",
+          "material": "M0-01638-16 Galvanized Steel Plate Water Pump Support Plate 16 RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "OP10-1",
+      "opName": "Remove the sheet metal and check the frame",
+      "wi": "WI-ME-36-OP10-1",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP10-1",
+          "opName": "Remove the sheet metal and check the frame",
+          "wi": "WI-ME-36-OP10-1",
+          "family": "OP",
+          "materialCode": "M0-01638-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-00",
+          "material": "M0-01638-00 Galvanized Steel Plate Base Frame Welding Assembly RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "FW10-1",
+      "opName": "Pre-welded compressor assembly",
+      "wi": "WI-ME-36-FW10-1",
+      "family": "FW",
+      "parts": [
+        {
+          "op": "FW10-1",
+          "opName": "Pre-welded compressor assembly",
+          "wi": "WI-ME-36-FW10-1",
+          "family": "FW",
+          "materialCode": "E0-10123-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "E0-10123-00",
+          "material": "E0-10123-00 Compressor Assembly ZEV112AE-4X9-GNB Carrier"
+        },
+        {
+          "op": "FW10-1",
+          "opName": "Pre-welded compressor assembly",
+          "wi": "WI-ME-36-FW10-1",
+          "family": "FW",
+          "materialCode": "H0-00289-30",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00289-30",
+          "material": "H0-00289-30 Regenerator 7HP 1-5/8X5/8 Tongli"
+        },
+        {
+          "op": "FW10-1",
+          "opName": "Pre-welded compressor assembly",
+          "wi": "WI-ME-36-FW10-1",
+          "family": "FW",
+          "materialCode": "P0-00774-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-01",
+          "material": "P0-00774-01 Copper Tube Exhaust Tube 2"
+        },
+        {
+          "op": "FW10-1",
+          "opName": "Pre-welded compressor assembly",
+          "wi": "WI-ME-36-FW10-1",
+          "family": "FW",
+          "materialCode": "P0-00774-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-00",
+          "material": "P0-00774-00 Copper Tube Exhaust Tube 1"
+        },
+        {
+          "op": "FW10-1",
+          "opName": "Pre-welded compressor assembly",
+          "wi": "WI-ME-36-FW10-1",
+          "family": "FW",
+          "materialCode": "P0-00774-10",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-10",
+          "material": "P0-00774-10 Copper Tube Suction Tube 1 with Insulation"
+        },
+        {
+          "op": "FW10-1",
+          "opName": "Pre-welded compressor assembly",
+          "wi": "WI-ME-36-FW10-1",
+          "family": "FW",
+          "materialCode": "P0-00774-11",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-11",
+          "material": "P0-00774-11 Copper Tube Suction Tube 2 with Insulation"
+        }
+      ]
+    },
+    {
+      "op": "FW10-2",
+      "opName": "Pre-welded PHE assembly",
+      "wi": "WI-ME-36-FW10-2",
+      "family": "FW",
+      "parts": [
+        {
+          "op": "FW10-2",
+          "opName": "Pre-welded PHE assembly",
+          "wi": "WI-ME-36-FW10-2",
+          "family": "FW",
+          "materialCode": "P0-00774-09",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-09",
+          "material": "2xP0-00774-09 copper suction pipe"
+        },
+        {
+          "op": "FW10-2",
+          "opName": "Pre-welded PHE assembly",
+          "wi": "WI-ME-36-FW10-2",
+          "family": "FW",
+          "materialCode": "H0-00137-02",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00137-02",
+          "material": "2xH0-00137-02 copper filter"
+        },
+        {
+          "op": "FW10-2",
+          "opName": "Pre-welded PHE assembly",
+          "wi": "WI-ME-36-FW10-2",
+          "family": "FW",
+          "materialCode": "P0-00774-06",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-06",
+          "material": "2xP0-00774-06 copper pipe"
+        },
+        {
+          "op": "FW10-2",
+          "opName": "Pre-welded PHE assembly",
+          "wi": "WI-ME-36-FW10-2",
+          "family": "FW",
+          "materialCode": "V0-00040-00",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00040-00",
+          "material": "2xV0-00040-00 expansion valve body"
+        },
+        {
+          "op": "FW10-2",
+          "opName": "Pre-welded PHE assembly",
+          "wi": "WI-ME-36-FW10-2",
+          "family": "FW",
+          "materialCode": "H0-00289-00",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00289-00",
+          "material": "2xH0-00289-00 PHE"
+        },
+        {
+          "op": "FW10-2",
+          "opName": "Pre-welded PHE assembly",
+          "wi": "WI-ME-36-FW10-2",
+          "family": "FW",
+          "materialCode": "P0-00774-07",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-07",
+          "material": "2xP0-00774-07 copper pipe"
+        }
+      ]
+    },
+    {
+      "op": "FW10-3",
+      "opName": "Pre-welded reservoir assembly",
+      "wi": "WI-ME-36-FW10-3",
+      "family": "FW",
+      "parts": [
+        {
+          "op": "FW10-3",
+          "opName": "Pre-welded reservoir assembly",
+          "wi": "WI-ME-36-FW10-3",
+          "family": "FW",
+          "materialCode": "H0-00251-02",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00251-02",
+          "material": "2xH0-00251-02 Reservoir Welded Interface 12.7"
+        },
+        {
+          "op": "FW10-3",
+          "opName": "Pre-welded reservoir assembly",
+          "wi": "WI-ME-36-FW10-3",
+          "family": "FW",
+          "materialCode": "P0-00774-04",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-04",
+          "material": "P0-00774-04 Copper Tube Regenerator to Liquid Storage Tank 1"
+        },
+        {
+          "op": "FW10-3",
+          "opName": "Pre-welded reservoir assembly",
+          "wi": "WI-ME-36-FW10-3",
+          "family": "FW",
+          "materialCode": "P0-00774-05",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-05",
+          "material": "P0-00774-05 Copper Tube Regenerator to Liquid Storage Tank 2"
+        }
+      ]
+    },
+    {
+      "op": "PA20-1",
+      "opName": "Pre-installed outlet pipe assembly",
+      "wi": "WI-ME-36-PA20-1",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA20-1",
+          "opName": "Pre-installed outlet pipe assembly",
+          "wi": "WI-ME-36-PA20-1",
+          "family": "PA",
+          "materialCode": "E0-50005-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "E0-50005-00",
+          "material": "E0-50005-00 Water Pressure Sensor"
+        },
+        {
+          "op": "PA20-1",
+          "opName": "Pre-installed outlet pipe assembly",
+          "wi": "WI-ME-36-PA20-1",
+          "family": "PA",
+          "materialCode": "E0-50000-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "E0-50000-00",
+          "material": "E0-50000-00 Water Temperature Sensor"
+        },
+        {
+          "op": "PA20-1",
+          "opName": "Pre-installed outlet pipe assembly",
+          "wi": "WI-ME-36-PA20-1",
+          "family": "PA",
+          "materialCode": "V0-00079-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 3,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00079-00(球阀 G1_2)",
+          "material": "V0-00079-00 G1/2 Ball Valve SUS304 Internal and External Threads"
+        },
+        {
+          "op": "PA20-1",
+          "opName": "Pre-installed outlet pipe assembly",
+          "wi": "WI-ME-36-PA20-1",
+          "family": "PA",
+          "materialCode": "P0-00773-40",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-40",
+          "material": "P0-00773-40 Stainless Steel Water Outlet Assembly BTMS600-ESB40"
+        },
+        {
+          "op": "PA20-1",
+          "opName": "Pre-installed outlet pipe assembly",
+          "wi": "WI-ME-36-PA20-1",
+          "family": "PA",
+          "materialCode": "V0-00069-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00069-01",
+          "material": "V0-00069-01 Waterway Safety Valve 3.5bar CalaPhi"
+        },
+        {
+          "op": "PA20-1",
+          "opName": "Pre-installed outlet pipe assembly",
+          "wi": "WI-ME-36-PA20-1",
+          "family": "PA",
+          "materialCode": "P0-00748-03",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00748-03",
+          "material": "P0-00748-03 Safety Valve Copper Joint"
+        },
+        {
+          "op": "PA20-1",
+          "opName": "Pre-installed outlet pipe assembly",
+          "wi": "WI-ME-36-PA20-1",
+          "family": "PA",
+          "materialCode": "P0-00773-30",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-30",
+          "material": "P0-00773-30 Stainless Steel PTC Water Outlet Pipe BTMS600-ESB40"
+        }
+      ]
+    },
+    {
+      "op": "PA20-2",
+      "opName": "Pre-installed PHE",
+      "wi": "WI-ME-36-PA20-2",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA20-2",
+          "opName": "Pre-installed PHE",
+          "wi": "WI-ME-36-PA20-2",
+          "family": "PA",
+          "materialCode": "M0-01638-13",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-13",
+          "material": "2*M0-01638-13 Galvanized Steel Plate Heat Exchanger Support 13 RAL7035 Small Orange Grain"
+        },
+        {
+          "op": "PA20-2",
+          "opName": "Pre-installed PHE",
+          "wi": "WI-ME-36-PA20-2",
+          "family": "PA",
+          "materialCode": "M0-01638-14",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-14",
+          "material": "2*M0-01638-14 Galvanized Steel Plate EEV Support 14 RAL7035 Small Orange Grain"
+        },
+        {
+          "op": "PA20-2",
+          "opName": "Pre-installed PHE",
+          "wi": "WI-ME-36-PA20-2",
+          "family": "PA",
+          "materialCode": "M0-00316-05",
+          "expectedQtyFromWIText": 4,
+          "stepOccurrenceQty": 4,
+          "foundInStepProduct": true,
+          "stpNames": "M0-00316-05",
+          "material": "4*M0-00316-05 Diameter 16 Single Side Tube Clip"
+        },
+        {
+          "op": "PA20-2",
+          "opName": "Pre-installed PHE",
+          "wi": "WI-ME-36-PA20-2",
+          "family": "PA",
+          "materialCode": "M0-01638-35",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-35",
+          "material": "M0-01638-35Galvanized Steel Plate Water Pipe Support Plate 35 RAL7035 Orange Texture"
+        },
+        {
+          "op": "PA20-2",
+          "opName": "Pre-installed PHE",
+          "wi": "WI-ME-36-PA20-2",
+          "family": "PA",
+          "materialCode": "R0-00291-14",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-14",
+          "material": "R0-00291-14 Plate Heat Exchanger Insulation Cotton 14 NBR/PVC"
+        },
+        {
+          "op": "PA20-2",
+          "opName": "Pre-installed PHE",
+          "wi": "WI-ME-36-PA20-2",
+          "family": "PA",
+          "materialCode": "R0-00291-15",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-15",
+          "material": "R0-00291-15 Plate Heat Exchanger Side Insulation Cotton 15 NBR/PVC"
+        }
+      ]
+    },
+    {
+      "op": "OP20-2",
+      "opName": "Install PTC and water outlet pipe",
+      "wi": "WI-ME-36-OP20-2",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP20-2",
+          "opName": "Install PTC and water outlet pipe",
+          "wi": "WI-ME-36-OP20-2",
+          "family": "OP",
+          "materialCode": "E0-10146-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "E0-10146-00",
+          "material": "E0-10146-00 PTC Heater 16kW (Chuck Connection) S9A022-3 Saiying"
+        }
+      ]
+    },
+    {
+      "op": "OP20-3",
+      "opName": "Install the reservoir, copper tube single pipe",
+      "wi": "WI-ME-36-OP20-3",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP20-3",
+          "opName": "Install the reservoir, copper tube single pipe",
+          "wi": "WI-ME-36-OP20-3",
+          "family": "OP",
+          "materialCode": "P0-00774-02",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-02",
+          "material": "P0-00774-02Copper Tube Condenser to Regenerator 1"
+        },
+        {
+          "op": "OP20-3",
+          "opName": "Install the reservoir, copper tube single pipe",
+          "wi": "WI-ME-36-OP20-3",
+          "family": "OP",
+          "materialCode": "P0-00774-03",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-03",
+          "material": "P0-00774-03Copper Tube Condenser to Regenerator 2"
+        },
+        {
+          "op": "OP20-3",
+          "opName": "Install the reservoir, copper tube single pipe",
+          "wi": "WI-ME-36-OP20-3",
+          "family": "OP",
+          "materialCode": "P0-00774-08",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-08",
+          "material": "2xP0-00774-08Copper Tube Filter to Liquid Storage Tank"
+        }
+      ]
+    },
+    {
+      "op": "GRD20-1",
+      "opName": "Grinding",
+      "wi": "WI-ME-36-GRD20-1",
+      "family": "GRD",
+      "parts": [
+        {
+          "op": "GRD20-1",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD20-1",
+          "family": "GRD",
+          "materialCode": "P0-00774-09",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-09",
+          "material": "2xP0-00774-09 copper suction pipe"
+        },
+        {
+          "op": "GRD20-1",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD20-1",
+          "family": "GRD",
+          "materialCode": "H0-00137-02",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00137-02",
+          "material": "2xH0-00137-02 copper filter"
+        },
+        {
+          "op": "GRD20-1",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD20-1",
+          "family": "GRD",
+          "materialCode": "P0-00774-06",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-06",
+          "material": "2xP0-00774-06 copper pipe"
+        },
+        {
+          "op": "GRD20-1",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD20-1",
+          "family": "GRD",
+          "materialCode": "V0-00040-00",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00040-00",
+          "material": "2xV0-00040-00 expansion valve body"
+        },
+        {
+          "op": "GRD20-1",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD20-1",
+          "family": "GRD",
+          "materialCode": "H0-00289-00",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00289-00",
+          "material": "2xH0-00289-00 PHE"
+        },
+        {
+          "op": "GRD20-1",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD20-1",
+          "family": "GRD",
+          "materialCode": "P0-00774-07",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-07",
+          "material": "2xP0-00774-07 copper pipe"
+        }
+      ]
+    },
+    {
+      "op": "PA30-1",
+      "opName": "Stick condenser cotton",
+      "wi": "WI-ME-36-PA30-1",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA30-1",
+          "opName": "Stick condenser cotton",
+          "wi": "WI-ME-36-PA30-1",
+          "family": "PA",
+          "materialCode": "H0-00290-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00290-00",
+          "material": "H0-00290-00 Microchannel Heat Exchanger Left 1022X465X311"
+        },
+        {
+          "op": "PA30-1",
+          "opName": "Stick condenser cotton",
+          "wi": "WI-ME-36-PA30-1",
+          "family": "PA",
+          "materialCode": "R0-00291-16",
+          "expectedQtyFromWIText": 3,
+          "stepOccurrenceQty": 3,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-16",
+          "material": "3*R0-00291-16 Condenser Side Sealing Cotton PU"
+        },
+        {
+          "op": "PA30-1",
+          "opName": "Stick condenser cotton",
+          "wi": "WI-ME-36-PA30-1",
+          "family": "PA",
+          "materialCode": "R0-00291-17",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-17",
+          "material": "2*R0-00291-17 Condenser Bottom Sealing Cotton PU"
+        },
+        {
+          "op": "PA30-1",
+          "opName": "Stick condenser cotton",
+          "wi": "WI-ME-36-PA30-1",
+          "family": "PA",
+          "materialCode": "R0-00291-25",
+          "expectedQtyFromWIText": 6,
+          "stepOccurrenceQty": 6,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-25",
+          "material": "6*R0-00291-25 Rubber Pad 50X23X6 Hardness 70 Single Side Adhesive EPDM"
+        }
+      ]
+    },
+    {
+      "op": "PA30-2",
+      "opName": "Pre-installed exhaust valve",
+      "wi": "WI-ME-36-PA30-2",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA30-2",
+          "opName": "Pre-installed exhaust valve",
+          "wi": "WI-ME-36-PA30-2",
+          "family": "PA",
+          "materialCode": "P0-00773-50",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-50",
+          "material": "P0-00773-50 Stainless Steel Radiator Water Outlet Pipe BTMS600-ESB40"
+        },
+        {
+          "op": "PA30-2",
+          "opName": "Pre-installed exhaust valve",
+          "wi": "WI-ME-36-PA30-2",
+          "family": "PA",
+          "materialCode": "V0-00045-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00045-00",
+          "material": "V0-00045-00 Plastic Exhaust Valve CalaPhi"
+        }
+      ]
+    },
+    {
+      "op": "OP30-2",
+      "opName": "Install the sheet metal bracket",
+      "wi": "WI-ME-36-OP30-2",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP30-2",
+          "opName": "Install the sheet metal bracket",
+          "wi": "WI-ME-36-OP30-2",
+          "family": "OP",
+          "materialCode": "M0-01638-07",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-07",
+          "material": "M0-01638-07 Galvanized Steel Plate Rear Beam 7 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP30-2",
+          "opName": "Install the sheet metal bracket",
+          "wi": "WI-ME-36-OP30-2",
+          "family": "OP",
+          "materialCode": "M0-01638-09",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-09",
+          "material": "M0-01638-09 Galvanized Steel Plate Heat Dissipation Water Tank Beam 9 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP30-2",
+          "opName": "Install the sheet metal bracket",
+          "wi": "WI-ME-36-OP30-2",
+          "family": "OP",
+          "materialCode": "M0-01639-55",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01639-55",
+          "material": "M0-01639-55 Galvanized Steel Plate Door Lock Guard Plate RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "OP30-3",
+      "opName": "Install Heat Dissipation water tank and outlet pipe",
+      "wi": "WI-ME-36-OP30-3",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP30-3",
+          "opName": "Install Heat Dissipation water tank and outlet pipe",
+          "wi": "WI-ME-36-OP30-3",
+          "family": "OP",
+          "materialCode": "H0-00291-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00291-00",
+          "material": "H0-00291-00 Heat Dissipation Water Tank Chuck 50.5"
+        }
+      ]
+    },
+    {
+      "op": "OP30-4",
+      "opName": "Install the condenser",
+      "wi": "WI-ME-36-OP30-4",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP30-4",
+          "opName": "Install the condenser",
+          "wi": "WI-ME-36-OP30-4",
+          "family": "OP",
+          "materialCode": "R0-00291-18",
+          "expectedQtyFromWIText": 3,
+          "stepOccurrenceQty": 3,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-18",
+          "material": "3*R0-00291-18 Condenser Sealing Cotton PU"
+        }
+      ]
+    },
+    {
+      "op": "OP30-5",
+      "opName": "Install the copper pipe support sheet metal",
+      "wi": "WI-ME-36-OP30-5",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP30-5",
+          "opName": "Install the copper pipe support sheet metal",
+          "wi": "WI-ME-36-OP30-5",
+          "family": "OP",
+          "materialCode": "M0-01638-30",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-30",
+          "material": "2*M0-01638-30 Galvanized Steel Plate Rear Pillar 30 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP30-5",
+          "opName": "Install the copper pipe support sheet metal",
+          "wi": "WI-ME-36-OP30-5",
+          "family": "OP",
+          "materialCode": "M0-01639-15",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01639-15",
+          "material": "M0-01639-15 Galvanized Steel Plate Expansion Tank Support Plate 15 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP30-5",
+          "opName": "Install the copper pipe support sheet metal",
+          "wi": "WI-ME-36-OP30-5",
+          "family": "OP",
+          "materialCode": "M0-01639-16",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01639-16",
+          "material": "M0-01639-16 Galvanized Steel Plate Regenerator Support Plate 16 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP30-5",
+          "opName": "Install the copper pipe support sheet metal",
+          "wi": "WI-ME-36-OP30-5",
+          "family": "OP",
+          "materialCode": "F0-00241-50",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 3,
+          "foundInStepProduct": true,
+          "stpNames": "F0-00241-50",
+          "material": "2*F0-00241-50 U-Bolt DN50 SUS304"
+        },
+        {
+          "op": "OP30-5",
+          "opName": "Install the copper pipe support sheet metal",
+          "wi": "WI-ME-36-OP30-5",
+          "family": "OP",
+          "materialCode": "M0-01639-22",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01639-22",
+          "material": "M0-01639-22 Galvanized Steel Plate Inlet and Outlet Water Pipe Support Plate RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "OP30-6",
+      "opName": "Install the fan support plate and the single copper pipe",
+      "wi": "WI-ME-36-OP30-6",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP30-6",
+          "opName": "Install the fan support plate and the single copper pipe",
+          "wi": "WI-ME-36-OP30-6",
+          "family": "OP",
+          "materialCode": "M0-01638-27",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-27",
+          "material": "M0-01638-27 Galvanized Steel Plate Fan Support Plate 27 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP30-6",
+          "opName": "Install the fan support plate and the single copper pipe",
+          "wi": "WI-ME-36-OP30-6",
+          "family": "OP",
+          "materialCode": "M0-01638-34",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-34",
+          "material": "M0-01638-34Galvanized Steel Plate Fan Support Plate 34 RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "GRD30-1",
+      "opName": "Install Compressor Assembly",
+      "wi": "WI-ME-36-GRD30-1",
+      "family": "GRD",
+      "parts": [
+        {
+          "op": "GRD30-1",
+          "opName": "Install Compressor Assembly",
+          "wi": "WI-ME-36-GRD30-1",
+          "family": "GRD",
+          "materialCode": "E0-10123-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "E0-10123-00",
+          "material": "E0-10123-00 Compressor Assembly ZEV112AE-4X9-GNB Carrier"
+        },
+        {
+          "op": "GRD30-1",
+          "opName": "Install Compressor Assembly",
+          "wi": "WI-ME-36-GRD30-1",
+          "family": "GRD",
+          "materialCode": "H0-00289-30",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00289-30",
+          "material": "H0-00289-30 Regenerator 7HP 1-5/8X5/8 Tongli"
+        },
+        {
+          "op": "GRD30-1",
+          "opName": "Install Compressor Assembly",
+          "wi": "WI-ME-36-GRD30-1",
+          "family": "GRD",
+          "materialCode": "P0-00774-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-01",
+          "material": "P0-00774-01 Copper Tube Exhaust Tube 2"
+        },
+        {
+          "op": "GRD30-1",
+          "opName": "Install Compressor Assembly",
+          "wi": "WI-ME-36-GRD30-1",
+          "family": "GRD",
+          "materialCode": "P0-00774-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-00",
+          "material": "P0-00774-00 Copper Tube Exhaust Tube 1"
+        },
+        {
+          "op": "GRD30-1",
+          "opName": "Install Compressor Assembly",
+          "wi": "WI-ME-36-GRD30-1",
+          "family": "GRD",
+          "materialCode": "P0-00774-10",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-10",
+          "material": "P0-00774-10 Copper Tube Suction Tube 1 with Insulation"
+        },
+        {
+          "op": "GRD30-1",
+          "opName": "Install Compressor Assembly",
+          "wi": "WI-ME-36-GRD30-1",
+          "family": "GRD",
+          "materialCode": "P0-00774-11",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-11",
+          "material": "P0-00774-11 Copper Tube Suction Tube 2 with Insulation"
+        }
+      ]
+    },
+    {
+      "op": "GRD30-2",
+      "opName": "Grinding",
+      "wi": "WI-ME-36-GRD30-2",
+      "family": "GRD",
+      "parts": [
+        {
+          "op": "GRD30-2",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD30-2",
+          "family": "GRD",
+          "materialCode": "P0-00774-09",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-09",
+          "material": "2xP0-00774-09 copper suction pipe"
+        },
+        {
+          "op": "GRD30-2",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD30-2",
+          "family": "GRD",
+          "materialCode": "H0-00137-02",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00137-02",
+          "material": "2xH0-00137-02 copper filter"
+        },
+        {
+          "op": "GRD30-2",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD30-2",
+          "family": "GRD",
+          "materialCode": "P0-00774-06",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-06",
+          "material": "2xP0-00774-06 copper pipe"
+        },
+        {
+          "op": "GRD30-2",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD30-2",
+          "family": "GRD",
+          "materialCode": "V0-00040-00",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00040-00",
+          "material": "2xV0-00040-00 expansion valve body"
+        },
+        {
+          "op": "GRD30-2",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD30-2",
+          "family": "GRD",
+          "materialCode": "H0-00289-00",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00289-00",
+          "material": "2xH0-00289-00 PHE"
+        },
+        {
+          "op": "GRD30-2",
+          "opName": "Grinding",
+          "wi": "WI-ME-36-GRD30-2",
+          "family": "GRD",
+          "materialCode": "P0-00774-07",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00774-07",
+          "material": "2xP0-00774-07 copper pipe"
+        }
+      ]
+    },
+    {
+      "op": "PA40-1",
+      "opName": "Pre-installed water pump",
+      "wi": "WI-ME-36-PA40-1",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA40-1",
+          "opName": "Pre-installed water pump",
+          "wi": "WI-ME-36-PA40-1",
+          "family": "PA",
+          "materialCode": "E0-30033-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "E0-30033-00(出口竖直)",
+          "material": "E0-30033-00 Water Pump Jianke 50W Refill Pump"
+        },
+        {
+          "op": "PA40-1",
+          "opName": "Pre-installed water pump",
+          "wi": "WI-ME-36-PA40-1",
+          "family": "PA",
+          "materialCode": "P0-00775-02",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00775-02",
+          "material": "P0-00775-02 Rubber Hose from Water Tank to Water Pump EPDM"
+        },
+        {
+          "op": "PA40-1",
+          "opName": "Pre-installed water pump",
+          "wi": "WI-ME-36-PA40-1",
+          "family": "PA",
+          "materialCode": "P0-00775-03",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00775-03",
+          "material": "P0-00775-03 Rubber Hose from Water Pump to Water Inlet EPDM"
+        },
+        {
+          "op": "PA40-1",
+          "opName": "Pre-installed water pump",
+          "wi": "WI-ME-36-PA40-1",
+          "family": "PA",
+          "materialCode": "F0-00081-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "F0-00081-01",
+          "material": "HongJia F0-00081-01"
+        },
+        {
+          "op": "PA40-1",
+          "opName": "Pre-installed water pump",
+          "wi": "WI-ME-36-PA40-1",
+          "family": "PA",
+          "materialCode": "F0-00082-01",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 3,
+          "foundInStepProduct": true,
+          "stpNames": "F0-00082-01",
+          "material": "2*F0-00082-01 Elastic Clamp"
+        }
+      ]
+    },
+    {
+      "op": "PA40-2",
+      "opName": "Pre-installed inlet pipe",
+      "wi": "WI-ME-36-PA40-2",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "V0-00079-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 3,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00079-00(球阀 G1_2)",
+          "material": "V0-00079-00 ball valve"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "V0-00080-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00080-00",
+          "material": "V0-00080-00 check valve"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "P0-00748-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00748-01",
+          "material": "P0-00748-01 copper joint"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "R0-00436-02",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 7,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00436-02",
+          "material": "R0-00436-02 EPDM gasket"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "R0-00436-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00436-01",
+          "material": "R0-00436-01 EPDM gasket"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "E0-50005-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "E0-50005-00",
+          "material": "E0-50005-00 coolant pressure sensor"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "P0-00773-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-00",
+          "material": "P0-00773-00 inlet pipe assembly"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "E0-50000-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "E0-50000-00",
+          "material": "E0-50000-00 coolant temperature sensor"
+        },
+        {
+          "op": "PA40-2",
+          "opName": "Pre-installed inlet pipe",
+          "wi": "WI-ME-36-PA40-2",
+          "family": "PA",
+          "materialCode": "P0-00598-61",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00598-61(YJ补水口)",
+          "material": "P0-00598-61 liquid injection coolant replenishment port"
+        }
+      ]
+    },
+    {
+      "op": "OP40-1",
+      "opName": "Install the three-way valve piping",
+      "wi": "WI-ME-36-OP40-1",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP40-1",
+          "opName": "Install the three-way valve piping",
+          "wi": "WI-ME-36-OP40-1",
+          "family": "OP",
+          "materialCode": "V0-00077-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00077-01",
+          "material": "V0-00077-01 Electronic Three-Way Water Valve Y157B130BL Tianbo"
+        },
+        {
+          "op": "OP40-1",
+          "opName": "Install the three-way valve piping",
+          "wi": "WI-ME-36-OP40-1",
+          "family": "OP",
+          "materialCode": "P0-00773-10",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-10",
+          "material": "P0-00773-10 Stainless Steel Water Pump Outlet Assembly BTMS600-ESB40"
+        },
+        {
+          "op": "OP40-1",
+          "opName": "Install the three-way valve piping",
+          "wi": "WI-ME-36-OP40-1",
+          "family": "OP",
+          "materialCode": "P0-00773-60",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-60_支架 | P0-00773-60",
+          "material": "P0-00773-60 Stainless Steel Water Tank Branch Pipe 60"
+        },
+        {
+          "op": "OP40-1",
+          "opName": "Install the three-way valve piping",
+          "wi": "WI-ME-36-OP40-1",
+          "family": "OP",
+          "materialCode": "P0-00773-90",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-90",
+          "material": "P0-00773-90 Stainless Steel Tee Valve to Plate Heat Exchanger 90 BTMS600-ESB40"
+        },
+        {
+          "op": "OP40-1",
+          "opName": "Install the three-way valve piping",
+          "wi": "WI-ME-36-OP40-1",
+          "family": "OP",
+          "materialCode": "P0-00773-20",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-20",
+          "material": "P0-00773-20Stainless Steel PTC Water Inlet Pipe BTMS600-ESB40"
+        }
+      ]
+    },
+    {
+      "op": "OP40-2",
+      "opName": "Install the water inlet pipe",
+      "wi": "WI-ME-36-OP40-2",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP40-2",
+          "opName": "Install the water inlet pipe",
+          "wi": "WI-ME-36-OP40-2",
+          "family": "OP",
+          "materialCode": "F0-00241-64",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "F0-00241-64",
+          "material": "F0-00241-64 U-Bolt M6 OD63.5 SUS304"
+        }
+      ]
+    },
+    {
+      "op": "OP40-3",
+      "opName": "Install the make-up pump",
+      "wi": "WI-ME-36-OP40-3",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP40-3",
+          "opName": "Install the make-up pump",
+          "wi": "WI-ME-36-OP40-3",
+          "family": "OP",
+          "materialCode": "E0-30033-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "E0-30033-00(出口竖直)",
+          "material": "E0-30033-00 Make-up Pump"
+        },
+        {
+          "op": "OP40-3",
+          "opName": "Install the make-up pump",
+          "wi": "WI-ME-36-OP40-3",
+          "family": "OP",
+          "materialCode": "P0-00775-02",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00775-02",
+          "material": "P0-00775-02 hose from the coolant replenishment tank to the Make-up Pump"
+        },
+        {
+          "op": "OP40-3",
+          "opName": "Install the make-up pump",
+          "wi": "WI-ME-36-OP40-3",
+          "family": "OP",
+          "materialCode": "P0-00775-03",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00775-03",
+          "material": "P0-00775-03 hose from the Make-up Pump to the inlet pipe"
+        }
+      ]
+    },
+    {
+      "op": "OP40-4",
+      "opName": "Install the inlet pipe of the heat dissipation water tank, remove the positioning fixturey",
+      "wi": "WI-ME-36-OP40-4",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP40-4",
+          "opName": "Install the inlet pipe of the heat dissipation water tank, remove the positioning fixturey",
+          "wi": "WI-ME-36-OP40-4",
+          "family": "OP",
+          "materialCode": "P0-00773-70",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-70",
+          "material": "P0-00773-70 Stainless Steel Braided Corrugated Pipe 70 with 50.5 Coupler and Insulation"
+        },
+        {
+          "op": "OP40-4",
+          "opName": "Install the inlet pipe of the heat dissipation water tank, remove the positioning fixturey",
+          "wi": "WI-ME-36-OP40-4",
+          "family": "OP",
+          "materialCode": "P0-00773-71",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-71",
+          "material": "P0-00773-71 Stainless Steel Braided Corrugated Pipe 71 with 50.5 Coupler and Insulation"
+        },
+        {
+          "op": "OP40-4",
+          "opName": "Install the inlet pipe of the heat dissipation water tank, remove the positioning fixturey",
+          "wi": "WI-ME-36-OP40-4",
+          "family": "OP",
+          "materialCode": "P0-00773-50",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-50",
+          "material": "P0-00773-50 Stainless Steel Radiator Water Outlet Pipe BTMS600-ESB40"
+        },
+        {
+          "op": "OP40-4",
+          "opName": "Install the inlet pipe of the heat dissipation water tank, remove the positioning fixturey",
+          "wi": "WI-ME-36-OP40-4",
+          "family": "OP",
+          "materialCode": "V0-00045-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "V0-00045-00",
+          "material": "V0-00045-00 Plastic Exhaust Valve CalaPhi"
+        }
+      ]
+    },
+    {
+      "op": "PA50-1",
+      "opName": "Pre-installed the makeup water tank",
+      "wi": "WI-ME-36-PA50-1",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA50-1",
+          "opName": "Pre-installed the makeup water tank",
+          "wi": "WI-ME-36-PA50-1",
+          "family": "PA",
+          "materialCode": "H0-00288-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00288-00",
+          "material": "H0-00288-00 Right Type Makeup Water Tank 9L"
+        },
+        {
+          "op": "PA50-1",
+          "opName": "Pre-installed the makeup water tank",
+          "wi": "WI-ME-36-PA50-1",
+          "family": "PA",
+          "materialCode": "P0-00775-01",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00775-01",
+          "material": "P0-00775-01Rubber Hose from Safety Valve to Water Tank EPDM"
+        },
+        {
+          "op": "PA50-1",
+          "opName": "Pre-installed the makeup water tank",
+          "wi": "WI-ME-36-PA50-1",
+          "family": "PA",
+          "materialCode": "F0-00150-06",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 3,
+          "foundInStepProduct": true,
+          "stpNames": "F0-00150-06",
+          "material": "F0-00150-06Compensatory Hose Clamp 10-16 SUS304 Norma"
+        }
+      ]
+    },
+    {
+      "op": "OP50-1",
+      "opName": "Install the makeup water tank component",
+      "wi": "WI-ME-36-OP50-1",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP50-1",
+          "opName": "Install the makeup water tank component",
+          "wi": "WI-ME-36-OP50-1",
+          "family": "OP",
+          "materialCode": "H0-00288-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00288-00",
+          "material": "H0-00288-00 Right-Side Water Make-Up Tank"
+        }
+      ]
+    },
+    {
+      "op": "OP50-2",
+      "opName": "Install the expansion tank",
+      "wi": "WI-ME-36-OP50-2",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP50-2",
+          "opName": "Install the expansion tank",
+          "wi": "WI-ME-36-OP50-2",
+          "family": "OP",
+          "materialCode": "H0-00292-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00292-00",
+          "material": "H0-00292-00 Expansion Tank 5L 0.3Bar G3/4 External Thread"
+        },
+        {
+          "op": "OP50-2",
+          "opName": "Install the expansion tank",
+          "wi": "WI-ME-36-OP50-2",
+          "family": "OP",
+          "materialCode": "H0-00293-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "H0-00293-00",
+          "material": "H0-00293-00 Expansion Tank 12L 0.3Bar G3/4 External Thread Yifeng"
+        }
+      ]
+    },
+    {
+      "op": "OP50-3",
+      "opName": "Install the three-phase reactor",
+      "wi": "WI-ME-36-OP50-3",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP50-3",
+          "opName": "Install the three-phase reactor",
+          "wi": "WI-ME-36-OP50-3",
+          "family": "OP",
+          "materialCode": "M0-01639-19",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01639-19",
+          "material": "M0-01639-19 Galvanized Steel Plate Reactor Cover Plate 19 RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "OP50-4",
+      "opName": "Install expansion tank piping",
+      "wi": "WI-ME-36-OP50-4",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP50-4",
+          "opName": "Install expansion tank piping",
+          "wi": "WI-ME-36-OP50-4",
+          "family": "OP",
+          "materialCode": "P0-00773-75",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-75",
+          "material": "P0-00773-75 Stainless Steel Braided Corrugated Pipe 75 G3/4 with 2 Washers 1"
+        },
+        {
+          "op": "OP50-4",
+          "opName": "Install expansion tank piping",
+          "wi": "WI-ME-36-OP50-4",
+          "family": "OP",
+          "materialCode": "P0-00773-74",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "P0-00773-74",
+          "material": "P0-00773-74 Stainless Steel Braided Corrugated Pipe 74 G3/4 with 2 Washers"
+        }
+      ]
+    },
+    {
+      "op": "PA60-1",
+      "opName": "Pre-installed electrical control cabinet assembly",
+      "wi": "WI-ME-36-PA60-1",
+      "family": "PA",
+      "parts": [
+        {
+          "op": "PA60-1",
+          "opName": "Pre-installed electrical control cabinet assembly",
+          "wi": "WI-ME-36-PA60-1",
+          "family": "PA",
+          "materialCode": "F0-00171-03",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "F0-00171-03",
+          "material": "F0-00171-03*3 Shengjiu Hinge CL252-1"
+        },
+        {
+          "op": "PA60-1",
+          "opName": "Pre-installed electrical control cabinet assembly",
+          "wi": "WI-ME-36-PA60-1",
+          "family": "PA",
+          "materialCode": "M0-01638-52",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-52",
+          "material": "M0-01638-52 Galvanized Steel Plate Electrical Cabinet Support Plate 52 RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "OP60-1",
+      "opName": "Install fan assembly",
+      "wi": "WI-ME-36-OP60-1",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP60-1",
+          "opName": "Install fan assembly",
+          "wi": "WI-ME-36-OP60-1",
+          "family": "OP",
+          "materialCode": "R0-00290-14",
+          "expectedQtyFromWIText": 6,
+          "stepOccurrenceQty": 5,
+          "foundInStepProduct": false,
+          "stpNames": "R0-00290-14",
+          "material": "6*R0-00290-14 fan sealing cotton"
+        }
+      ]
+    },
+    {
+      "op": "OP60-2",
+      "opName": "Hoist control box",
+      "wi": "WI-ME-36-OP60-2",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP60-2",
+          "opName": "Hoist control box",
+          "wi": "WI-ME-36-OP60-2",
+          "family": "OP",
+          "materialCode": "E0-50006-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "E0-50006-00",
+          "material": "E0-50006-00 Ambient Temperature Sensor"
+        }
+      ]
+    },
+    {
+      "op": "OP180-1",
+      "opName": "Install the function test windshield",
+      "wi": "WI-ME-36-OP180-1",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP180-1",
+          "opName": "Install the function test windshield",
+          "wi": "WI-ME-36-OP180-1",
+          "family": "OP",
+          "materialCode": "M0-01638-31",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-31",
+          "material": "M0-01638-31 Galvanized Steel Plate Front Upper Cover Plate 31 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP180-1",
+          "opName": "Install the function test windshield",
+          "wi": "WI-ME-36-OP180-1",
+          "family": "OP",
+          "materialCode": "M0-01638-33",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-33",
+          "material": "M0-01638-33 Galvanized Steel Plate Rear Upper Cover Plate 33 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP180-1",
+          "opName": "Install the function test windshield",
+          "wi": "WI-ME-36-OP180-1",
+          "family": "OP",
+          "materialCode": "M0-01638-19",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-19",
+          "material": "M0-01638-19 Galvanized Steel Plate Upper Side Plate 19 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP180-1",
+          "opName": "Install the function test windshield",
+          "wi": "WI-ME-36-OP180-1",
+          "family": "OP",
+          "materialCode": "M0-01638-24",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-24",
+          "material": "M0-01638-24 Galvanized Steel Plate Rear Upper Cover Plate 24 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP180-1",
+          "opName": "Install the function test windshield",
+          "wi": "WI-ME-36-OP180-1",
+          "family": "OP",
+          "materialCode": "M0-01638-32",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-32",
+          "material": "M0-01638-32 Galvanized Steel Plate Rear Upper Cover Plate 32 RAL7035 Orange Texture"
+        }
+      ]
+    },
+    {
+      "op": "OP210-3",
+      "opName": "Stick sheet metal cotton",
+      "wi": "WI-ME-36-OP210-3",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP210-3",
+          "opName": "Stick sheet metal cotton",
+          "wi": "WI-ME-36-OP210-3",
+          "family": "OP",
+          "materialCode": "R0-00290-08",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 0,
+          "foundInStepProduct": true,
+          "stpNames": "",
+          "material": "R0-00290-08"
+        },
+        {
+          "op": "OP210-3",
+          "opName": "Stick sheet metal cotton",
+          "wi": "WI-ME-36-OP210-3",
+          "family": "OP",
+          "materialCode": "M0-01638-32",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-32",
+          "material": "M0-01638-32Galvanized Steel Plate Rear Upper Cover Plate 32 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP210-3",
+          "opName": "Stick sheet metal cotton",
+          "wi": "WI-ME-36-OP210-3",
+          "family": "OP",
+          "materialCode": "M0-01638-24",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-24",
+          "material": "M0-01638-24Galvanized Steel Plate Rear Upper Cover Plate 24 RAL7035 Orange Texture"
+        },
+        {
+          "op": "OP210-3",
+          "opName": "Stick sheet metal cotton",
+          "wi": "WI-ME-36-OP210-3",
+          "family": "OP",
+          "materialCode": "R0-00291-26",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-26",
+          "material": "R0-00291-26Sound Absorbing Cotton 26 Butyl Rubber + Single Component Sound Absorbing Cotton 608X342X11"
+        },
+        {
+          "op": "OP210-3",
+          "opName": "Stick sheet metal cotton",
+          "wi": "WI-ME-36-OP210-3",
+          "family": "OP",
+          "materialCode": "R0-00291-27",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-27",
+          "material": "R0-00291-27Sound Absorbing Cotton 27 Butyl Rubber + Single Component Sound Absorbing Cotton 560X342X11"
+        }
+      ]
+    },
+    {
+      "op": "OP210-4",
+      "opName": "Install the left and right door panels",
+      "wi": "WI-ME-36-OP210-4",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP210-4",
+          "opName": "Install the left and right door panels",
+          "wi": "WI-ME-36-OP210-4",
+          "family": "OP",
+          "materialCode": "R0-00291-32",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-32",
+          "material": "R0-00291-32 Sand Prevention Net"
+        },
+        {
+          "op": "OP210-4",
+          "opName": "Install the left and right door panels",
+          "wi": "WI-ME-36-OP210-4",
+          "family": "OP",
+          "materialCode": "R0-00291-32",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-32",
+          "material": "R0-00291-32 Sand Prevention Net 32"
+        }
+      ]
+    },
+    {
+      "op": "OP210-5",
+      "opName": "Install cover plate and bottom grid",
+      "wi": "WI-ME-36-OP210-5",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "R0-00291-26",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-26",
+          "material": "2*R0-00291-26 sound-absorbing cotton"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "R0-00291-27",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-27",
+          "material": "R0-00291-27 sound-absorbing cotton"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "R0-00291-33",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-33",
+          "material": "R0-00291-33 sand-proof net"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "M0-01638-24",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-24",
+          "material": "2*M0-01638-24 rear upper cover"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "M0-01638-32",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-32",
+          "material": "M0-01638-32 rear upper cover"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "M0-01638-25",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-25",
+          "material": "M0-01638-25 front lower cover"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "M0-01638-59",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-59",
+          "material": "2*M0-01638-59 forklift hole cover"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "M0-01638-26",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-26",
+          "material": "2*M0-01638-26 front lower cover"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "M0-01638-19",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-19",
+          "material": "M0-01638-19 upper side plate"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "R0-00291-33",
+          "expectedQtyFromWIText": 2,
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "R0-00291-33",
+          "material": "2*R0-00291-33 sand-proof net"
+        },
+        {
+          "op": "OP210-5",
+          "opName": "Install cover plate and bottom grid",
+          "wi": "WI-ME-36-OP210-5",
+          "family": "OP",
+          "materialCode": "M0-01638-53",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 2,
+          "foundInStepProduct": true,
+          "stpNames": "M0-01638-53",
+          "material": "M0-01638-53 lower side plate"
+        }
+      ]
+    },
+    {
+      "op": "OP220-1",
+      "opName": "Paste label",
+      "wi": "WI-ME-36-OP220-1",
+      "family": "OP",
+      "parts": [
+        {
+          "op": "OP220-1",
+          "opName": "Paste label",
+          "wi": "WI-ME-36-OP220-1",
+          "family": "OP",
+          "materialCode": "F0-00264-00",
+          "expectedQtyFromWIText": "",
+          "stepOccurrenceQty": 1,
+          "foundInStepProduct": true,
+          "stpNames": "F0-00264-00",
+          "material": "F0-00264-00 Grounding Warning Label English Version PET"
+        }
+      ]
+    }
+  ]
+}

@@ -138,7 +138,7 @@ window.WORKFLOW_DATA = [
     "tab": "OP10-2",
     "wi": "WI-ME-36-OP10-2",
     "code": "OP10-2",
-    "name": "Install the water pump assembly and positioning jig",
+    "name": "Install the water pump assembly and positioning",
     "date": "2026-06-06",
     "version": "A/0",
     "family": "OP",
