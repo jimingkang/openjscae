@@ -2,7 +2,7 @@ const fs = require('fs')
 const path = require('path')
 const JSZip = require('jszip')
 
-const workbookPath = path.resolve(__dirname, '../../Draft - WI-ME-36 NeoVolta 60KW Work Instruction-A0.xlsx')
+const workbookPath = path.resolve(__dirname, '../../Draft-WI-ME-36NeoVolta60KW_Work_Instruction-A0.xlsx')
 const outputPath = path.resolve(__dirname, '../workflow-data.js')
 const assetDir = path.resolve(__dirname, '../assets')
 
