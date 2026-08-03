@@ -13,6 +13,9 @@ objects/
 *.mov
 *.MOV
 workflow-web/assets/mp4/
+workflow-web/HES0600-LHAA01-0801.stp
+HES0600-LHAA01multi-level BOM.xlsm
+Draft-WI-ME-36NeoVolta60KW_Work_Instruction-A0.xlsx
 *.swp
 *~
 .idea/
