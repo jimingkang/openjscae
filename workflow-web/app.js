@@ -1,4 +1,5 @@
 const workflow = window.WORKFLOW_DATA || []
+const stpOperationParts = window.STP_OP_PARTS || {}
 const statusOptions = ['Not Started', 'In Progress', 'Hold', 'Done']
 const statusClass = {
   'Not Started': 'not-started',
@@ -45,7 +46,48 @@ const escapeHtml = value => String(value || '').replace(/[&<>"']/g, char => ({
   "'": '&#39;'
 })[char])
 
+const operationVideos = {
+  'OP30-3': {
+    src: 'assets/mp4/OP30-3 Install  sound insulation cover to Comp.一次焊后压缩机包棉1.mp4'
+  },
+  'OP30-4': {
+    src: 'assets/mp4/OP30-4 Install radiator bracket安装散热水箱支架.mp4'
+  },
+  'OP30-6': {
+    src: 'assets/mp4/OP30-6 Install plastic air vent and radiator outlet pipe安装排气阀、散热水箱出管.mp4'
+  },
+  'OP30-12': {
+    src: 'assets/mp4/OP30-12 Install fan frames and copper tubes安装风机钣金、铜管安装.mp4'
+  },
+  'OP40-1': {
+    src: 'assets/mp4/OP40-1-install-three-way-valve.mp4',
+    poster: 'assets/OP40-1-image117.png'
+  },
+  'OP40-3': {
+    src: 'assets/mp4/OP40-3 Install make-up pump to frame安装补水泵.mp4'
+  },
+  'OP70-1': {
+    src: 'assets/mp4/OP70-1 Fan wire routing #1 风机线束走线1.mp4'
+  },
+  'OP70-2': {
+    src: 'assets/mp4/OP70-2 Fan wire routing #2 风机线束走线2.mp4'
+  },
+  'OP70-3': {
+    src: 'assets/mp4/OP70-3 Fan wire routing #3 风机线束走线3.mp4'
+  },
+  'OP70-4': {
+    src: 'assets/mp4/OP70-4 Fan wire routing #4 风机线束走线4.mp4'
+  },
+  'OP70-5': {
+    src: 'assets/mp4/OP70-5 High-voltage wire harness routing #1 高压线束走线1.mp4'
+  }
+}
+
 const textBlock = value => escapeHtml(value).replace(/\n/g, '<br>')
+
+function assetUrl (path) {
+  return String(path || '').split('/').map(part => encodeURIComponent(part)).join('/')
+}
 
 function unique (items) {
   return [...new Set(items.filter(Boolean))]
@@ -82,6 +124,7 @@ function familyCounts () {
 function matchesQuery (item) {
   const query = state.query.trim().toLowerCase()
   if (!query) return true
+  const stpParts = stpOperationParts[item.code] || []
   return [
     item.code,
     item.name,
@@ -90,6 +133,7 @@ function matchesQuery (item) {
     ...item.ppe,
     ...item.tools,
     ...item.materials,
+    ...stpParts.flatMap(part => [part.materialCode, part.material, part.stpNames]),
     ...item.steps.flatMap(step => [step.action, step.keyPoint, step.consequence])
   ].join(' ').toLowerCase().includes(query)
 }
@@ -203,6 +247,43 @@ function chips (items) {
   return `<div class="chips">${items.map(item => `<span class="chip">${escapeHtml(item)}</span>`).join('')}</div>`
 }
 
+function stpPartsHtml (item) {
+  const parts = stpOperationParts[item.code] || []
+  if (!parts.length) return ''
+
+  return `<section class="stp-parts">
+    <div class="section-heading">
+      <h4 class="section-title">STP Matched Parts</h4>
+      <span>${parts.length} matched</span>
+    </div>
+    <div class="stp-table-wrap">
+      <table class="stp-table">
+        <thead>
+          <tr>
+            <th>Part No.</th>
+            <th>WI Qty</th>
+            <th>STP Qty</th>
+            <th>Part Description</th>
+            <th>STP Name</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${parts.map(part => `
+            <tr>
+              <td><strong>${escapeHtml(part.materialCode)}</strong></td>
+              <td>${escapeHtml(part.expectedQtyFromWIText || '-')}</td>
+              <td>${escapeHtml(part.stepOccurrenceQty || '-')}</td>
+              <td>${escapeHtml(part.material)}</td>
+              <td>${escapeHtml(part.stpNames || part.materialCode)}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted stp-note">STP Qty is the total occurrence count found in the full STEP assembly. Use WI/BOM for operation quantity.</p>
+  </section>`
+}
+
 function stepImages (images, loading = 'lazy') {
   if (!images || !images.length) return ''
   return `<div class="step-images">
@@ -212,6 +293,26 @@ function stepImages (images, loading = 'lazy') {
       </a>
     `).join('')}
   </div>`
+}
+
+function firstStepImage (item) {
+  return item.steps.flatMap(step => step.images || [])[0]?.src || ''
+}
+
+function operationVideoHtml (item) {
+  const video = operationVideos[item.code]
+  if (!video) return ''
+
+  const poster = video.poster || firstStepImage(item)
+  const posterAttr = poster ? ` poster="${escapeHtml(assetUrl(poster))}"` : ''
+
+  return `<section class="op-video">
+    <h4 class="section-title">Assembly Video - ${escapeHtml(item.code)}</h4>
+    <video class="op-video-player" controls preload="metadata" playsinline${posterAttr}>
+      <source src="${escapeHtml(assetUrl(video.src))}" type="video/mp4">
+      Your browser does not support embedded video playback.
+    </video>
+  </section>`
 }
 
 function selectedItem () {
@@ -269,7 +370,7 @@ function exportCurrentPdf () {
 }
 
 function detailHtml (item, options = {}) {
-  const { includeStatus = true, imageLoading = 'lazy' } = options
+  const { includeStatus = true, imageLoading = 'lazy', includeVideo = true } = options
   return `
     <div class="detail-head">
       <div class="detail-title">
@@ -287,6 +388,10 @@ function detailHtml (item, options = {}) {
         <section class="info-box"><h4>Tools</h4>${chips(item.tools)}</section>
         <section class="info-box"><h4>Parts / Materials</h4>${chips(item.materials)}</section>
       </div>
+
+      ${stpPartsHtml(item)}
+
+      ${includeVideo ? operationVideoHtml(item) : ''}
 
       <section>
         <h4 class="section-title">Workflow Steps</h4>
@@ -343,7 +448,7 @@ function allOperationsHtml () {
     </header>
     ${workflow.map(item => `
       <article class="detail print-operation">
-        ${detailHtml(item, { includeStatus: false, imageLoading: 'eager' })}
+        ${detailHtml(item, { includeStatus: false, imageLoading: 'eager', includeVideo: false })}
       </article>
     `).join('')}
   `

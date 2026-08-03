@@ -575,6 +575,20 @@ meter {
   text-transform: uppercase;
 }
 
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.section-heading span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
 .chips {
   display: flex;
   flex-wrap: wrap;
@@ -639,6 +653,66 @@ meter {
   max-height: 260px;
   height: auto;
   object-fit: contain;
+}
+
+.stp-parts {
+  min-width: 0;
+}
+
+.stp-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.stp-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.stp-table th,
+.stp-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 9px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.stp-table th {
+  background: #f4f7f9;
+  color: #344050;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.stp-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.stp-table td:nth-child(2),
+.stp-table td:nth-child(3) {
+  white-space: nowrap;
+}
+
+.stp-note {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.op-video {
+  min-width: 0;
+}
+
+.op-video-player {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #111820;
 }
 
 .controls {
@@ -780,6 +854,7 @@ meter {
   .view-tabs,
   .flow-band,
   #monitorView,
+  .op-video,
   .status-button,
   .step-images a::after {
     display: none !important;
@@ -868,6 +943,7 @@ meter {
   }
 
   .info-box,
+  .stp-parts,
   .step,
   .control-card {
     break-inside: avoid;
@@ -883,6 +959,21 @@ meter {
   .chip {
     border-color: var(--line);
     padding: 3px 7px;
+  }
+
+  .stp-table-wrap {
+    overflow: visible;
+    border-radius: 0;
+  }
+
+  .stp-table {
+    min-width: 0;
+    font-size: 8pt;
+  }
+
+  .stp-table th,
+  .stp-table td {
+    padding: 4px;
   }
 
   .step-images {

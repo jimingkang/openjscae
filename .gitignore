@@ -10,6 +10,9 @@ objects/
 # work files
 .DS_Store
 *.log
+*.mov
+*.MOV
+workflow-web/assets/mp4/
 *.swp
 *~
 .idea/
@@ -17,4 +20,3 @@ objects/
 # project ignores
 packages/web/examples/
 .history
-
